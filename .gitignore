@@ -1,0 +1,39 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+dist/
+dev-dist/
+WORKPLAN-*.md
+
+# Logs
+*.log
+npm-debug.log*
+
+# Local environment & secrets
+.env
+.env.*
+!.env.example
+
+# User backup & local IndexedDB exports (NEVER commit personal data)
+*.backup.json
+*backup*.json
+indexeddb-dump*
+
+# OS & Editor
+.DS_Store
+.idea/
+*.swp
+
+# Local machine symlink to personal skills hub
+.agents/skills
+
+# Local agent/workspace instructions and editor settings
+.agents/
+.cursorrules
+CLAUDE.md
+AGENTS.md
+CONSTRAINTS.md
+PROJECT_MANIFEST.md
+.vscode/
+.github/copilot-instructions.md
